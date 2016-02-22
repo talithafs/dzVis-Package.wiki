@@ -8,5 +8,5 @@ The dzVis is an OpenCPU Web Application for Data Zoom to make charts of economic
 
 Should you have any doubts, please contact the author:
 
-Talitha Speranza
+>Talitha Speranza
 talitha.speranza@gmail.com
